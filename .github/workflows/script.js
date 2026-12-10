@@ -1,1 +1,1 @@
-console.log("hello world this is a simple workflow");
+console.log("this is a test script for github actions");
